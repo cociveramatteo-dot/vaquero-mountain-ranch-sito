@@ -64,6 +64,7 @@ p{margin:0}
 .griglia{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .griglia--ampia{gap:24px}
 .griglia--2col{align-items:center;gap:clamp(32px,6vw,88px)}
+.griglia--2col h2{font-size:clamp(2rem,3.6vw,3.5rem)}
 @media (min-width:600px){.griglia--c2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (min-width:900px){
   .griglia--c3{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -102,7 +103,7 @@ p{margin:0}
 .foto--3x2{aspect-ratio:3/2}
 .foto--16x10{aspect-ratio:16/10}
 .foto--quadrata{aspect-ratio:1/1}
-.foto--fascia{height:clamp(240px,40vw,520px)}
+.foto--fascia{height:clamp(240px,40vw,520px);max-width:var(--larghezza);margin-inline:auto}
 .foto--alta{aspect-ratio:4/5}
 .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .foto figcaption{position:relative;display:inline-flex;align-items:center;gap:8px;background:var(--c-bosco);color:var(--c-crema);font-size:13px;line-height:1.4;padding:7px 12px;border:1px solid rgba(239,230,210,.25);max-width:100%}
