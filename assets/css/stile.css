@@ -167,7 +167,7 @@ p{margin:0}
 .etichetta{align-self:flex-start;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--c-bosco);background:var(--c-oro);padding:4px 10px;border-radius:2px}
 .riga-prezzo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;border-top:1px solid var(--linea-su-scuro);padding-top:18px;font-size:15px;margin-top:auto}
 .riga-prezzo strong{font-weight:600;font-size:1.125rem}
-.card-evidenza__azioni{display:flex;flex-wrap:wrap;gap:12px}
+.card-evidenza__azioni{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
 .card-evidenza__azioni .btn{flex:1 1 180px}
 .card .foto{height:300px;aspect-ratio:auto}
 .card__corpo{padding:30px;display:flex;flex-direction:column;gap:16px;flex:1}
