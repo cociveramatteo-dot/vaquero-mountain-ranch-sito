@@ -94,6 +94,7 @@ p{margin:0}
 .btn-scuro:hover,.chiaro .btn-scuro:hover{background:var(--c-bosco-3);color:var(--c-crema)}
 .chiaro .btn-scuro{color:var(--c-crema)}
 .gruppo-btn{display:flex;flex-wrap:wrap;gap:14px;padding-top:8px}
+.prezzi__nota + .gruppo-btn,.prezzi-scorri + .gruppo-btn{padding-top:28px}
 
 /* ---------- Badge e segnaposto ---------- */
 .badge{display:inline-block;font-family:var(--font-testo);font-size:11px;font-weight:600;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;border-radius:2px;vertical-align:middle}
