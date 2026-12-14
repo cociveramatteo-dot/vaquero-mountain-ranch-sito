@@ -338,16 +338,15 @@ p{margin:0}
 .recensioni__google:hover{color:var(--c-oro-link);border-color:var(--c-marrone-chiaro)}
 
 /* ---------- Gallery & Lightbox ---------- */
-.galleria{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(22px,3vw,36px)}
-@media (min-width:600px){.galleria{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:960px){.galleria{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.galleria__item{margin:0;display:flex;flex-direction:column;gap:10px}
+.galleria{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.8vw,22px)}
+.galleria__item{grid-column:span 6;margin:0}
+@media (min-width:600px){.galleria__item{grid-column:span 2}.galleria__item--largo{grid-column:span 3}}
 .galleria__apri{display:block;width:100%;padding:12px;background:var(--c-sabbia);border:1px solid var(--linea-su-chiaro);border-radius:2px;cursor:pointer;text-align:left;transition:border-color .15s}
 .galleria__apri:hover,.galleria__apri:focus-visible{border-color:var(--c-marrone)}
-.galleria__cornice{display:block;aspect-ratio:4/5;overflow:hidden;background:var(--c-sabbia-2)}
+.galleria__cornice{display:block;aspect-ratio:3/4;overflow:hidden;background:var(--c-sabbia-2)}
+.galleria__item--largo .galleria__cornice{aspect-ratio:3/2}
 .galleria__cornice img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}
 .galleria__apri:hover .galleria__cornice img{transform:scale(1.02)}
-.galleria__dida{font-size:14px;color:var(--c-scuro-testo);line-height:1.45;padding:0 2px}
 
 dialog.lightbox{padding:0;border:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;color:var(--c-crema)}
 dialog.lightbox::backdrop{background:rgba(12,17,14,.92)}
@@ -360,7 +359,6 @@ dialog.lightbox[open]{display:flex;align-items:center;justify-content:center}
 .lightbox__palco{width:100%;display:flex;align-items:center;justify-content:center;gap:16px;min-height:0}
 .lightbox__figura{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;max-width:100%;min-width:0}
 .lightbox__img{display:block;max-width:min(82vw,100%);max-height:72vh;width:auto;height:auto;object-fit:contain;border:1px solid var(--linea-su-scuro);background:var(--c-bosco-2)}
-.lightbox__didascalia{text-align:center;max-width:62ch;font-size:15px;line-height:1.55;color:var(--c-crema)}
 .lightbox__frecce-mobile{display:none;gap:12px}
 @media (max-width:599px){
   .lightbox__palco>.lightbox__btn{display:none}

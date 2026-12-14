@@ -8,7 +8,6 @@
   if (!buttons.length) return;
 
   var imgEl = dialog.querySelector('.lightbox__img');
-  var captionEl = dialog.querySelector('.lightbox__didascalia');
   var counterEl = dialog.querySelector('.lightbox__contatore');
   var closeBtn = dialog.querySelector('[data-lb="close"]');
   var prevBtns = Array.prototype.slice.call(dialog.querySelectorAll('[data-lb="prev"]'));
@@ -16,15 +15,12 @@
 
   var items = buttons.map(function (btn) {
     var img = btn.querySelector('img');
-    var figure = btn.closest('figure');
-    var cap = figure ? figure.querySelector('figcaption') : null;
     return {
       btn: btn,
       src: img ? img.getAttribute('src') : '',
       alt: img ? img.getAttribute('alt') : '',
       width: img ? img.getAttribute('width') : '',
-      height: img ? img.getAttribute('height') : '',
-      captionHtml: cap ? cap.innerHTML : ''
+      height: img ? img.getAttribute('height') : ''
     };
   });
 
@@ -38,7 +34,6 @@
     imgEl.setAttribute('alt', item.alt);
     if (item.width) imgEl.setAttribute('width', item.width);
     if (item.height) imgEl.setAttribute('height', item.height);
-    captionEl.innerHTML = item.captionHtml;
     counterEl.textContent = (current + 1) + ' / ' + items.length;
   }
 
